@@ -352,7 +352,7 @@ metadata:
 spec:
   acme:
     server: https://acme-v02.api.letsencrypt.org/directory
-    email: chaurejaishree@gmail.com
+    email: hdarji783@gmail.com
     privateKeySecretRef:
       name: letsencrypt-account-key
     solvers:
